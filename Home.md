@@ -1,0 +1,1 @@
+ChrootCompile is used by GoboLinux to cleanly compile a program from source.
